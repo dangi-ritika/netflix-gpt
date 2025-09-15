@@ -1,9 +1,8 @@
-import './App.css';
-
+import Body from './components/Body';
 function App() {
   return (
-    <div className="flex justify-center items-center h-screen bg-blue-600 text-white"><h1 className='text-4xl font-bold'>Hello World!</h1>
-    </div>
+<Body/>
+
   );
 }
 
